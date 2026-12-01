@@ -1,5 +1,9 @@
 # Emberfall — Survive the Ashen Vale
 
+[![make.fun](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/mbahjito087-stack/best-survival-game-20261130-2200/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/mbahjito087-stack/best-survival-game-20261130-2200/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200)
+
 A complete, polished browser survival game. You are the ember-keeper of a
 vale where the light is dying. Gather by day, build by night, and do not
 let the cold — or the shadow wolves — take you.
